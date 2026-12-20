@@ -1,0 +1,24 @@
+# Сборочные артефакты и результаты проверок
+/build/
+/dist/
+/qa/
+
+# Пользовательские данные и журналы
+/data/
+/config.json
+*.log
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Служебное
+.tmp/
+.tools/
+.idea/
+.vscode/
+*.zip
